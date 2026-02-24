@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "fusion-mcp": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/user/Projects/BRQ/MCP/fusion-mcp",
+        "run",
+        "fusion-mcp"
+      ]
+    }
+  }
+}

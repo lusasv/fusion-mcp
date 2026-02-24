@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "fusion": {
+      "type": "local",
+      "command": ["uv", "--directory", "/Users/user/Projects/BRQ/MCP/fusion-mcp", "run", "fusion-mcp"],
+      "enabled": true
+    }
+  }
+}
